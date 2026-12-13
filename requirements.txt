@@ -1,0 +1,2 @@
+# Bundled in _ui_lib; install only if you remove the bundled QR library.
+qrcode==8.2
