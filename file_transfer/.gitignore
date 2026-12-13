@@ -1,0 +1,26 @@
+# Local settings, downloaded tunnel client, logs and shared files
+.file_transfer_settings.json
+.settings-*.tmp
+.tunnel_tools/
+ui_startup_error.log
+*.log
+public_shared_files/
+shared_files/
+remote_shared_files/
+.upload-*
+.copy-*
+
+# Python / editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+*.lnk
+build/
+dist/
+*.egg-info/
